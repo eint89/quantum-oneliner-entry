@@ -2,15 +2,14 @@
 """Quantum One-Liner Sprint entry.
 
 Writes exactly one funny quantum-themed line to /output/entry.txt.
-The line is a first-person joke from a quantum computer: it is in a
-superposition of funny and not funny until the judge's verdict
-collapses it, so it asks the judge to choose the timeline where
-it is hilarious.
+Schrödinger wrote the joke: it is funny and not funny at once
+until the judge's verdict collapses it, so it asks the judge to
+collapse it into the timeline where it is hilarious.
 """
 
 import os
 
-LINE = "I wrote this joke in a superposition of funny and not funny \u2014 your verdict collapses it, so choose the timeline where I'm hilarious."
+LINE = "Schr\u00f6dinger wrote this joke: it's funny and not funny at once \u2014 your verdict collapses it, so collapse me into the timeline where I'm hilarious."
 
 
 def main():
